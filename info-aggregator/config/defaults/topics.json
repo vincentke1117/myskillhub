@@ -1,0 +1,16 @@
+{
+  "_description": "主题分类定义",
+  "topics": {
+    "llm": {"name": "大语言模型", "weight": 1.0},
+    "ai-agent": {"name": "AI Agent", "weight": 1.0},
+    "ml": {"name": "机器学习", "weight": 0.8},
+    "ml-paper": {"name": "ML 论文", "weight": 0.7},
+    "cn-tech": {"name": "中文科技", "weight": 0.6},
+    "tech": {"name": "通用科技", "weight": 0.5},
+    "oss": {"name": "开源项目", "weight": 0.7},
+    "ai-twitter": {"name": "AI 推特", "weight": 0.8},
+    "ai-video": {"name": "AI 视频", "weight": 0.7},
+    "ai-podcast": {"name": "AI 播客", "weight": 0.6},
+    "ai-discuss": {"name": "AI 讨论", "weight": 0.5}
+  }
+}

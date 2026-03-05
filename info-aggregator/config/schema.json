@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "name", "enabled"],
+        "properties": {
+          "id": {"type": "string"},
+          "type": {"type": "string", "enum": ["rss", "twitter", "youtube", "github", "github-trending", "reddit", "podcast", "v2ex", "huggingface"]},
+          "name": {"type": "string"},
+          "url": {"type": "string"},
+          "enabled": {"type": "boolean"},
+          "priority": {"type": "boolean"},
+          "topics": {"type": "array", "items": {"type": "string"}},
+          "accounts": {"type": "array", "items": {"type": "string"}},
+          "lists": {"type": "array", "items": {"type": "string"}},
+          "channels": {"type": "array", "items": {"type": "string"}},
+          "repos": {"type": "array", "items": {"type": "string"}},
+          "languages": {"type": "array", "items": {"type": "string"}},
+          "subreddits": {"type": "array", "items": {"type": "string"}},
+          "feeds": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Original length: 500
+After clean_html: 📌 一句话摘要 本文通过阿里 Qwen 团队核心负责人林俊旸离职事件，深度剖析了小模型的技术突破及其与云厂商商业模式之间的结构性矛盾。 <div style="margin: 30px
+After truncate_text: 📌 一句话摘要 本文通过阿里 Qwen 团队核心负责人林俊旸离职事件，深度剖析了小模型的技术突破及其与云厂商商业模式之间的结构性矛盾。 <div style="margin: 30px
+After final clean: 📌 一句话摘要 本文通过阿里 Qwen 团队核心负责人林俊旸离职事件，深度剖析了小模型的技术突破及其与云厂商商业模式之间的结构性矛盾。 <div style="margin: 30px

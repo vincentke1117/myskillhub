@@ -1,0 +1,2457 @@
+{
+  "articles": [
+    {
+      "id": "https://simonwillison.net/guides/agentic-engineering-patterns/anti-patterns/#atom-everything",
+      "title": "Anti-patterns: things to avoid",
+      "url": "https://simonwillison.net/guides/agentic-engineering-patterns/anti-patterns/#atom-everything",
+      "summary": "<p><em><a href=\"https://simonwillison.net/guides/agentic-engineering-patterns/\">Agentic Engineering Patterns</a> &gt;</em></p>\n    <p>There are some behaviors that are anti-patterns in our weird new world of agentic engineering.</p>\n<h2 id=\"inflicting-unreviewed-code-on-collaborators\">Inflicting unreviewed code on collaborators</h2>\n<p>This anti-pattern is common and deeply frustrating.</p>\n<p><strong>Don't file pull requests with code you haven't reviewed yourself</strong>.</p>\n<p>If you open a",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "llm",
+        "ai-agent"
+      ],
+      "published_at": "2026-03-04T17:34:42+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://simonwillison.net/2026/Mar/4/qwen/#atom-everything",
+      "title": "Something is afoot in the land of Qwen",
+      "url": "https://simonwillison.net/2026/Mar/4/qwen/#atom-everything",
+      "summary": "<p>I'm behind on writing about Qwen 3.5, a truly remarkable family of open weight models released by Alibaba's Qwen team over the past few weeks. I'm hoping that the 3.5 family doesn't turn out to be Qwen's swan song, seeing as that team has had some very high profile departures in the past 24 hours.</p>\n<p>It all started with <a href=\"https://twitter.com/JustinLin610/status/2028865835373359513\">this tweet</a> from Junyang Lin (<a href=\"https://twitter.com/JustinLin610\">@JustinLin610</a>):</p>\n<",
+      "source": "Simon Willison",
+      "source_id": "simonwillison",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "llm",
+        "ai-agent"
+      ],
+      "published_at": "2026-03-04T15:50:03+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2bb5935b",
+      "title": "林俊旸离开的 48 小时：一条朋友圈、一个小模型、和一个万亿美金的假设",
+      "url": "https://www.bestblogs.dev/article/2bb5935b",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">本文通过阿里 Qwen 团队核心负责人林俊旸离职事件，深度剖析了小模型的技术突破及其与云厂商商业模式之间的结构性矛盾。</p>\n        </div>\n<div style=\"margin: 30px",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T19:47:11+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029520732016042221",
+      "title": "技术案例：北京学校利用旧 Mac 组建本地 AI Agent 集群",
+      "url": "https://www.bestblogs.dev/status/2029520732016042221",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">介绍北京一所学校利用旧 Mac 电脑通过统一内存优势部署本地化 AI Agent 的案例。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 2",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T11:33:43+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_7695a0f6",
+      "title": "用架构建议流程实现架构决策去中心化",
+      "url": "https://www.bestblogs.dev/article/7695a0f6",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">本文探讨了“架构建议流程”，这是一种去中心化的方法论，任何团队成员都可以通过向专家和受影响方寻求建议而非寻求许可来做出架构决策。</p>\n        </div>\n<div style=\"margin:",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T11:33:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029518019794444787",
+      "title": "安全预警：针对 KOL 的合作诈骗与 WPS 漏洞投毒",
+      "url": "https://www.bestblogs.dev/status/2029518019794444787",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">提醒 KOL 警惕利用 WPS 老漏洞进行的恶意文档投毒攻击。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 20px; backgroun",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T11:22:57+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_cef296f4",
+      "title": "企业级 OpenClaw 最强拍档来了！万亿参数的国产多模态大模型，刚刚开源发布",
+      "url": "https://www.bestblogs.dev/article/cef296f4",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">YuanLab.ai 开源发布万亿参数多模态大模型源 Yuan3.0 Ultra，通过 LAEP 专家剪枝和 RIRM 强化学习机制，显著提升了企业级 Agent 的处理效率与任务精度。</p>\n     ",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T11:19:15+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_b802bf6",
+      "title": "#450.程序员的“印刷机”时刻：对话 Claude Code 创造者 Boris Cherny 的 AI 编程进化论",
+      "url": "https://www.bestblogs.dev/podcast/b802bf6",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">对话 Claude Code 创造者 Boris Cherny，探讨 AI 智能体如何彻底改变软件工程范式及工程师的未来角色。</p>\n        </div>\n<div style=\"margin: ",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T11:00:48+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_ab7b6842",
+      "title": "诺奖得主辛顿最新访谈：1 万个 AI 可以瞬间共享同一份“灵魂”，这就是为什么人类注定被超越",
+      "url": "https://www.bestblogs.dev/article/ab7b6842",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">AI 教父 Geoffrey Hinton 深度解析了神经网络的生物学起源、反向传播的物理直觉，并预警数字智能因其高效的知识共享机制终将超越并可能失控于人类。</p>\n        </div>\n<div",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T10:39:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029505370469851446",
+      "title": "用于专业期权投资组合管理的 Claude 深度提示词",
+      "url": "https://www.bestblogs.dev/status/2029505370469851446",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">一个高度详细且结构化的提示词，旨在将 Claude 转化为一名资深的期权交易投资组合经理。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 2",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T10:32:41+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_8c116621",
+      "title": "今日开源（2026-3-5）：源 Yuan3.0 Ultra 开源，统一多模态架构+LAEP 算法打造企业级万亿基础大模型",
+      "url": "https://www.bestblogs.dev/article/8c116621",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">本文汇总了 2026 年 3 月 5 日的开源 AI 项目，重点介绍了万亿级多模态大模型 Yuan3.0 Ultra 及其核心算法，以及视频处理、视觉推理等领域的最新进展。</p>\n        </di",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T10:31:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029504286615548375",
+      "title": "Google Workspace CLI：支持 AI Agent 与 MCP 的 Rust 命令行工具",
+      "url": "https://www.bestblogs.dev/status/2029504286615548375",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Google 推出由 Rust 编写的 Workspace CLI，支持动态 API 生成、MCP 协议及 40+ Agent 技能，适配人类与 AI Agent。</p>\n        </div>\n<",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T10:28:22+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_353cf12d",
+      "title": "在字节 Coze 里玩了 OpenClaw 和 Skill 后，我看到了新世界的大门。",
+      "url": "https://www.bestblogs.dev/article/353cf12d",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">本文通过在字节 Coze 平台部署 OpenClaw 和创建 Skill 的实操，探讨了 AI 时代“技能即应用”的范式转移，并预言传统工具类 App 将被统一的 Agent 入口取代。</p>\n     ",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T10:24:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029503082686558671",
+      "title": "Google Workspace CLI：面向开发者与 AI 智能体的统一命令行工具",
+      "url": "https://www.bestblogs.dev/status/2029503082686558671",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">谷歌发布官方 Workspace CLI，支持在终端管理 Drive、Gmail 和 Calendar，并内置了智能体技能。</p>\n        </div>\n<div style=\"margin: 3",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T10:23:35+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_91a9d500",
+      "title": "GitHub 数据显示 AI 工具正在创造“便利循环”，重塑开发者的语言选择",
+      "url": "https://www.bestblogs.dev/article/91a9d500",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">GitHub 2025 年 Octoverse 数据显示，AI 编程助手正在推动一种“便利循环”，通过偏好 TypeScript 可预测且类型安全的结构，使其成为最常用的语言。</p>\n        </",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T10:22:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029497156554342760",
+      "title": "OpenAI 开源 Symphony：从 AI 编程助手进化为自主开发智能体",
+      "url": "https://www.bestblogs.dev/status/2029497156554342760",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">OpenAI 开源 Symphony 项目，通过智能体自主监控看板并完成开发全流程，实现从“盯着 AI 写代码”到“管理 AI 任务”的范式转变。</p>\n        </div>\n<div style",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T10:00:03+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029493186134192502",
+      "title": "CEO 税对创新环境的负面打击",
+      "url": "https://www.bestblogs.dev/status/2029493186134192502",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Tan 认为拟议的 CEO 税会将创新人才和税收收入驱逐出旧金山。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 20px; backgro",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T09:44:16+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029486773207024052",
+      "title": "OpenClaw 详细安装教程推荐",
+      "url": "https://www.bestblogs.dev/status/2029486773207024052",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">推荐了一份包含实操截图、对新手极其友好的 OpenClaw 安装教程。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 20px; backg",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T09:18:47+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029478502433775983",
+      "title": "Anthropic 升级官方 Skill-creator 工具，强化 Agent 技能测试与优化",
+      "url": "https://www.bestblogs.dev/status/2029478502433775983",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Anthropic 升级了其官方 Skill-creator 工具，新增评估、并行测试及 A/B 对比功能，旨在降低非技术人员构建和优化 Agent 技能的门槛。</p>\n        </div>\n<d",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T08:45:55+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_cda09c4f",
+      "title": "图灵奖得主 Don Knuth 发论文致谢 Claude",
+      "url": "https://www.bestblogs.dev/article/cda09c4f",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">计算机科学泰斗 Don Knuth 在其最新论文中致谢 Claude 解决了困扰其数周的图论难题，标志着顶尖科学家对生成式 AI 严谨科研能力的重大改观。</p>\n        </div>\n<div s",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T08:19:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_da9e5b30",
+      "title": "2026-03-05 Hacker News Top Stories #",
+      "url": "https://www.bestblogs.dev/article/da9e5b30",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">本文汇总了 2026 年 3 月 5 日 Hacker News 的热门话题，涵盖了苹果低价 MacBook Neo 发布、工程简洁性反思、AI 代理模式及 Qwen 团队变动等前沿技术与行业动态。</p>",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T08:03:03+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029461149465624943",
+      "title": "Google 开源命令行工具 gws：在终端操作 Google Workspace 并集成 AI Agent",
+      "url": "https://www.bestblogs.dev/status/2029461149465624943",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Google 推出的 gws 命令行工具支持在终端管理 Google Workspace 生态，并可通过 MCP 协议深度集成 AI Agent 工作流。</p>\n        </div>\n<div s",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T07:36:58+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_493b6c09",
+      "title": "跳过 88%专家，保住 97%性能！MoE 推理的正确玩法| CVPR’26",
+      "url": "https://www.bestblogs.dev/article/493b6c09",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">本文介绍了 CVPR 接收的研究 MoDES，一种针对多模态 MoE 模型的无需训练动态专家跳过框架，通过输出和模态感知机制，在跳过 88% 专家的同时保留了 97% 的性能。</p>\n        </",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T07:31:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029454658587246870",
+      "title": "政府网站的“技术落后”反成 AI 抓取的天然优势",
+      "url": "https://www.bestblogs.dev/status/2029454658587246870",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">作者指出老旧政府网站因缺乏动态加载等复杂技术，反而极大降低了 AI 助理进行数据抓取的门槛和成本。</p>\n        </div>\n<div style=\"margin: 30px 0; paddin",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T07:11:10+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_ebba2751",
+      "title": "聊聊 DeepMind 创始人哈萨比斯：一个科学家与失控的 AI 竞赛",
+      "url": "https://www.bestblogs.dev/article/ebba2751",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">本文通过对《哈萨比斯：谷歌 AI 之脑》译者的访谈，深度复盘了 DeepMind 创始人哈萨比斯从象棋神童到诺奖科学家的成长历程、DeepMind 的崛起与战略失误，以及他在 AI 竞赛中的理想与野心。</",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T07:09:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029453448421552486",
+      "title": "警惕 AI 崇拜：揭秘大型互联网系统的工程复杂性",
+      "url": "https://www.bestblogs.dev/status/2029453448421552486",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">作者反驳了“AI 能轻松写出抖音”的言论，强调了后端架构、并发量及算法训练等系统工程的巨大挑战。</p>\n        </div>\n<div style=\"margin: 30px 0; padding",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T07:06:22+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029452211923894450",
+      "title": "Claude Code 推出全新 Auto Mode：智能平衡安全与效率",
+      "url": "https://www.bestblogs.dev/status/2029452211923894450",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Anthropic 为 Claude Code 引入 Auto Mode，通过智能风险评估减少用户确认干扰，提升自动化编程体验。</p>\n        </div>\n<div style=\"margin:",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T07:01:27+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_6a8f9e84",
+      "title": "林俊旸离职尘埃落定，吴泳铭邮件定调 | 深网",
+      "url": "https://www.bestblogs.dev/article/6a8f9e84",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">本文深度报道了阿里通义千问核心负责人林俊旸离职的始末，揭示了阿里将 AI 提升至集团战略核心后的组织阵痛、资源分配矛盾及顶尖 AI 人才流动的行业现状。</p>\n        </div>\n<div st",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T06:55:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029450481295343826",
+      "title": "X 平台创作者的生存之道与 IP 构建",
+      "url": "https://www.bestblogs.dev/status/2029450481295343826",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">作者总结了自己在 X 平台获得认可的六大要素，强调真实性、长期主义和去自动化。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 20px; b",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T06:54:34+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029447020214403237",
+      "title": "AIRI：开源全自动 AI 伴侣与 VTuber",
+      "url": "https://www.bestblogs.dev/status/2029447020214403237",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">AIRI 是一款全自动、开源的 AI 伴侣，能够玩游戏、在多个平台聊天，并利用 WebGPU 在本地运行。</p>\n        </div>\n<div style=\"margin: 30px 0; pa",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T06:40:49+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_950c3f2",
+      "title": "戏剧导演孟京辉×罗永浩！从“爱惹事的反叛者”，到戏剧乌托邦的建构者",
+      "url": "https://www.bestblogs.dev/podcast/950c3f2",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">先锋导演孟京辉对话罗永浩，深度复盘从戏剧叛逆者到生态建构者的进化历程，探讨艺术与商业的平衡之道。</p>\n        </div>\n<div style=\"margin: 30px 0; padding",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T06:00:01+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_c533096",
+      "title": "#380 从北京到华盛顿：从默茨之行看中美欧三角关系",
+      "url": "https://www.bestblogs.dev/podcast/c533096",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">探讨德国总理默茨访华背景下，欧洲外交政策从价值观导向向务实主义的结构性转变及其中美欧三角关系。</p>\n        </div>\n<div style=\"margin: 30px 0; padding:",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T06:00:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029436348025753646",
+      "title": "通义千问核心人才流失对阿里市值的冲击",
+      "url": "https://www.bestblogs.dev/status/2029436348025753646",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">作者点评了阿里巴巴股价下跌与通义千问（Qwen）核心团队成员离职之间的紧密关联。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 20px; ",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:58:25+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_1673033d",
+      "title": "谷歌曾说“不是秘密”的东西，Gemini 时代成了提款机：三人创业团队 48 小时濒临破产",
+      "url": "https://www.bestblogs.dev/article/1673033d",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">文章报道了一家初创公司因 Gemini API 密钥泄露在 48 小时内产生 8 万美元账单的惨剧，揭示了谷歌云 API 密钥架构中公共标识符与敏感凭证混用的深层安全隐患。</p>\n        </di",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:57:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_5d0c0853",
+      "title": "AI x 大前端性能稳定性：快手亿级 DAU 下的智能诊断实践",
+      "url": "https://www.bestblogs.dev/article/5d0c0853",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">快手通过构建「柯南 AI」平台，利用 Agent 架构将专家排障经验模型化，实现了亿级 DAU 规模下大前端性能问题的智能诊断与自动化应急处置。</p>\n        </div>\n<div style=",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:57:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_f8196a2",
+      "title": "GPT 5.4 泄露信息",
+      "url": "https://www.bestblogs.dev/video/f8196a2",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">本报告分析了 OpenAI GPT 5.4 泄露的规格参数，重点介绍了其 100 万 token 的上下文窗口、“极致思考模式”以及 OpenAI 向每月增量更新的战略转型。</p>\n        </d",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:47:49+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_18bd9a52",
+      "title": "顶级风投 a16z 华人合伙人最新访谈：不要再迷信 ARR 了",
+      "url": "https://www.bestblogs.dev/article/18bd9a52",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">a16z 合伙人 Jennifer Li 深度解析 AI 时代的增长质量，警惕虚假 ARR 狂热，强调应回归业务留存、AI 代理的任务化应用及搜索基础设施建设。</p>\n        </div>\n<di",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:41:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029431505760682248",
+      "title": "AI 创业战场选择：避开大厂，深耕垂直或出海",
+      "url": "https://www.bestblogs.dev/status/2029431505760682248",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">建议 AI 创业者避开国内通用层竞争，选择海外跨平台整合或垂直场景深耕。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 20px; back",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:39:10+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029431489419723117",
+      "title": "AI 创业的结构性机会：跨平台整合出海",
+      "url": "https://www.bestblogs.dev/status/2029431489419723117",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">分析海外工具链碎片化现状，指出跨平台整合是 AI 创业者的重要机会。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 20px; backgr",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:39:06+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029431404627710100",
+      "title": "Team Agent：企业级 AI 的新物种",
+      "url": "https://www.bestblogs.dev/status/2029431404627710100",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">提出 Team Agent 是不同于个人 Agent 的全新物种，能深度改变公司决策体系。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 2",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:38:46+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029430244026044721",
+      "title": "OpenAI Codex 发布 Windows 原生版本",
+      "url": "https://www.bestblogs.dev/status/2029430244026044721",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">OpenAI 的 Codex 应用正式登陆 Windows 平台，支持原生智能体沙盒及 PowerShell 开发环境。</p>\n        </div>\n<div style=\"margin: 30p",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:34:09+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029429557342945751",
+      "title": "GTC 周 AI 视频落地线下交流会预告",
+      "url": "https://www.bestblogs.dev/status/2029429557342945751",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">预告在 GTC 期间举办的关于 AI 视频创作（Seedream & Seedance）的深度落地分享会。</p>\n        </div>\n<div style=\"margin: 30px 0; pa",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:31:26+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029428568644620576",
+      "title": "宝玉开源 AI Skills 仓库",
+      "url": "https://www.bestblogs.dev/status/2029428568644620576",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">作者开源了其个人使用的 AI 技能（Skills）仓库，包含多种高质量的 Prompt 实践。</p>\n        </div>\n<div style=\"margin: 30px 0; padding:",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:27:30+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029428076632031676",
+      "title": "Claude Code 远程接管方案：支持 Telegram 与飞书连接",
+      "url": "https://www.bestblogs.dev/status/2029428076632031676",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">作者计划将 IM 连接架构做成 Claude Code 的 Skills，实现远程接管功能。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: ",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T05:25:33+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029416204339708177",
+      "title": "AI 作为人文与编程领域的效率杠杆：工业化流程与审美品味的结合",
+      "url": "https://www.bestblogs.dev/status/2029416204339708177",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">探讨 AI 如何作为杠杆放大程序员和人文工作者的能力，并分析了“工业化协作”与“审美驱动”在 AI 创作中的差异。</p>\n        </div>\n<div style=\"margin: 30px 0",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T04:38:22+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029413587869962587",
+      "title": "Helios：真正的实时长视频生成模型",
+      "url": "https://www.bestblogs.dev/status/2029413587869962587",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Helios 是一款全新的 AI 研究模型，旨在实现长视频的实时生成。</p>\n        </div>\n<div style=\"margin: 30px 0; padding: 20px; backg",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T04:27:58+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029412769192395104",
+      "title": "Google 官方 CLI 工具发布及其与 Claude Code 的集成",
+      "url": "https://www.bestblogs.dev/status/2029412769192395104",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Google 发布了基于 Rust 的官方命令行工具，支持操作 Google 全家桶并可作为 Claude Code 的 Skill 接入。</p>\n        </div>\n<div style=\"m",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T04:24:43+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_2029412083616632898",
+      "title": "强力推荐：面向人类和智能体的新型 Google Workspace CLI",
+      "url": "https://www.bestblogs.dev/status/2029412083616632898",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Thariq 盛赞 Google Workspace CLI 的发布，该工具旨在为人类开发者和 AI 智能体集成 Google Drive、Gmail 和日历等 API。</p>\n        </div",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T04:22:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_f0b04897",
+      "title": "达利欧最新长文：2026，像极了 1936 |【经纬低调分享】",
+      "url": "https://www.bestblogs.dev/article/f0b04897",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">瑞·达利欧通过“大周期”框架，指出当前全球秩序已进入从有序向失序转型的第六阶段，并预警 2026 年的全球局势与二战前夕的 1936 年高度相似。</p>\n        </div>\n<div style",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T04:22:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_14fc0191",
+      "title": "告别「边画边说」：LatentMorph 开启视觉生成隐式潜空间推理新范式",
+      "url": "https://www.bestblogs.dev/article/14fc0191",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">LatentMorph 提出了一种隐式潜空间推理框架，通过在连续空间内进行动态优化，使文生图模型摆脱显式文本推理的效率瓶颈，实现类人的创作直觉。</p>\n        </div>\n<div style=",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T04:12:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_1e36d9e",
+      "title": "互联网以来最大的商业变革刚刚发生",
+      "url": "https://www.bestblogs.dev/video/1e36d9e",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Liam Ottley 介绍了 “AI 操作系统”（AIOS），这是一个包含五个层级的战略框架，旨在帮助创始人实现业务自动化并重新夺回战略带宽。</p>\n        </div>\n<div style=",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T04:10:12+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://www.bestblogs.dev/feeds/RAW_57dd156d",
+      "title": "OpenClaw 之后，Agentic RL 有了新训练范式",
+      "url": "https://www.bestblogs.dev/article/57dd156d",
+      "summary": "<div>\n        <div style=\"margin: 30px 0; padding: 20px; background-color: #f8fafc; border-radius: 8px; border-left: 4px solid #2563eb;\">\n            <h3 style=\"color: #1e40af; margin: 0 0 12px 0; font-size: 16px; display: flex;\">\n                <span style=\"color: #2563eb; margin-right: 8px;\">📌</span> 一句话摘要\n            </h3>\n            <p style=\"margin: 0; line-height: 1.8; color: #334155;\">Claw-R1 是由中国科大提出的全新强化学习训练框架，通过连接 OpenClaw 真实运行环境与 RL 引擎，实现了从任务验证（RLVR）向环境交互（Runtime RL）的范式演进。</p>\n     ",
+      "source": "BestBlogs 中文",
+      "source_id": "bestblogs-zh",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "cn-tech",
+        "ai"
+      ],
+      "published_at": "2026-03-05T04:06:00+00:00",
+      "score": 56
+    },
+    {
+      "id": "https://huggingface.co/blog/nxp/bringing-robotics-ai-to-embedded-platforms",
+      "title": "Bringing Robotics AI to Embedded Platforms: Dataset Recording, VLA Fine‑Tuning, and On‑Device Optimizations",
+      "url": "https://huggingface.co/blog/nxp/bringing-robotics-ai-to-embedded-platforms",
+      "summary": "",
+      "source": "Hugging Face Blog",
+      "source_id": "huggingface-blog",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "ml"
+      ],
+      "published_at": "2026-03-05T14:16:49+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47261688",
+      "title": "Judge Orders Government to Begin Refunding More Than $130B in Tariffs",
+      "url": "https://www.wsj.com/politics/policy/judge-orders-government-to-begin-refunding-more-than-130-billion-in-tariffs-fdc1e62c",
+      "summary": "<p>Article URL: <a href=\"https://www.wsj.com/politics/policy/judge-orders-government-to-begin-refunding-more-than-130-billion-in-tariffs-fdc1e62c\">https://www.wsj.com/politics/policy/judge-orders-government-to-begin-refunding-more-than-130-billion-in-tariffs-fdc1e62c</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47261688\">https://news.ycombinator.com/item?id=47261688</a></p>\n<p>Points: 80</p>\n<p># Comments: 37</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T14:05:46+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47259177",
+      "title": "No right to relicense this project",
+      "url": "https://github.com/chardet/chardet/issues/327",
+      "summary": "<p>Article URL: <a href=\"https://github.com/chardet/chardet/issues/327\">https://github.com/chardet/chardet/issues/327</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47259177\">https://news.ycombinator.com/item?id=47259177</a></p>\n<p>Points: 316</p>\n<p># Comments: 191</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T08:37:51+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47258885",
+      "title": "Smalltalk's Browser: Unbeatable, yet Not Enough",
+      "url": "https://blog.lorenzano.eu/smalltalks-browser-unbeatable-yet-not-enough/",
+      "summary": "<p>Article URL: <a href=\"https://blog.lorenzano.eu/smalltalks-browser-unbeatable-yet-not-enough/\">https://blog.lorenzano.eu/smalltalks-browser-unbeatable-yet-not-enough/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47258885\">https://news.ycombinator.com/item?id=47258885</a></p>\n<p>Points: 78</p>\n<p># Comments: 24</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T07:57:25+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47258809",
+      "title": "Poor Man's Polaroid",
+      "url": "https://boxart.lt/blog/poor_mans_polaroid",
+      "summary": "<p>Article URL: <a href=\"https://boxart.lt/blog/poor_mans_polaroid\">https://boxart.lt/blog/poor_mans_polaroid</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47258809\">https://news.ycombinator.com/item?id=47258809</a></p>\n<p>Points: 95</p>\n<p># Comments: 35</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T07:44:33+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47258801",
+      "title": "Nvidia PersonaPlex 7B on Apple Silicon: Full-Duplex Speech-to-Speech in Swift",
+      "url": "https://blog.ivan.digital/nvidia-personaplex-7b-on-apple-silicon-full-duplex-speech-to-speech-in-native-swift-with-mlx-0aa5276f2e23",
+      "summary": "<p>Article URL: <a href=\"https://blog.ivan.digital/nvidia-personaplex-7b-on-apple-silicon-full-duplex-speech-to-speech-in-native-swift-with-mlx-0aa5276f2e23\">https://blog.ivan.digital/nvidia-personaplex-7b-on-apple-silicon-full-duplex-speech-to-speech-in-native-swift-with-mlx-0aa5276f2e23</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47258801\">https://news.ycombinator.com/item?id=47258801</a></p>\n<p>Points: 216</p>\n<p># Comments: 67</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T07:43:41+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47258641",
+      "title": "Jails for NetBSD – Kernel Enforced Isolation and Native Resource Control",
+      "url": "https://netbsd-jails.petermann-digital.de/",
+      "summary": "<p>Article URL: <a href=\"https://netbsd-jails.petermann-digital.de/\">https://netbsd-jails.petermann-digital.de/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47258641\">https://news.ycombinator.com/item?id=47258641</a></p>\n<p>Points: 51</p>\n<p># Comments: 15</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T07:23:40+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47258169",
+      "title": "OpenBSD on SGI: A Rollercoaster Story",
+      "url": "http://miod.online.fr/software/openbsd/stories/sgiall.html",
+      "summary": "<p>Article URL: <a href=\"http://miod.online.fr/software/openbsd/stories/sgiall.html\">http://miod.online.fr/software/openbsd/stories/sgiall.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47258169\">https://news.ycombinator.com/item?id=47258169</a></p>\n<p>Points: 46</p>\n<p># Comments: 2</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T06:16:36+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47258076",
+      "title": "Relax NG is a schema language for XML (2014)",
+      "url": "https://relaxng.org/",
+      "summary": "<p>Article URL: <a href=\"https://relaxng.org/\">https://relaxng.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47258076\">https://news.ycombinator.com/item?id=47258076</a></p>\n<p>Points: 35</p>\n<p># Comments: 22</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T06:01:18+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47257803",
+      "title": "Relicensing with AI-Assisted Rewrite",
+      "url": "https://tuananh.net/2026/03/05/relicensing-with-ai-assisted-rewrite/",
+      "summary": "<p>Article URL: <a href=\"https://tuananh.net/2026/03/05/relicensing-with-ai-assisted-rewrite/\">https://tuananh.net/2026/03/05/relicensing-with-ai-assisted-rewrite/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47257803\">https://news.ycombinator.com/item?id=47257803</a></p>\n<p>Points: 241</p>\n<p># Comments: 241</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T05:07:33+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47257637",
+      "title": "You Just Reveived",
+      "url": "https://dylan.gr/1772520728",
+      "summary": "<p>Article URL: <a href=\"https://dylan.gr/1772520728\">https://dylan.gr/1772520728</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47257637\">https://news.ycombinator.com/item?id=47257637</a></p>\n<p>Points: 202</p>\n<p># Comments: 64</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T04:37:43+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47257394",
+      "title": "The L in \"LLM\" Stands for Lying",
+      "url": "https://acko.net/blog/the-l-in-llm-stands-for-lying/",
+      "summary": "<p>Article URL: <a href=\"https://acko.net/blog/the-l-in-llm-stands-for-lying/\">https://acko.net/blog/the-l-in-llm-stands-for-lying/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47257394\">https://news.ycombinator.com/item?id=47257394</a></p>\n<p>Points: 414</p>\n<p># Comments: 256</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T04:02:32+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47257352",
+      "title": "Show HN: Poppy – A simple app to stay intentional with relationships",
+      "url": "https://poppy-connection-keeper.netlify.app/",
+      "summary": "<p>I built Poppy as a side project to help people keep in touch more intentionally. Would love feedback on onboarding, reminders, and overall UX. Happy to answer questions.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47257352\">https://news.ycombinator.com/item?id=47257352</a></p>\n<p>Points: 142</p>\n<p># Comments: 58</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T03:56:38+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47256545",
+      "title": "US tech firms pledge at White House to bear costs of energy for datacenters",
+      "url": "https://www.theguardian.com/us-news/2026/mar/04/us-tech-companies-energy-cost-pledge-white-house",
+      "summary": "<p>Article URL: <a href=\"https://www.theguardian.com/us-news/2026/mar/04/us-tech-companies-energy-cost-pledge-white-house\">https://www.theguardian.com/us-news/2026/mar/04/us-tech-companies-energy-cost-pledge-white-house</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47256545\">https://news.ycombinator.com/item?id=47256545</a></p>\n<p>Points: 116</p>\n<p># Comments: 124</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T02:00:07+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47255881",
+      "title": "Google Workspace CLI",
+      "url": "https://github.com/googleworkspace/cli",
+      "summary": "<p>Article URL: <a href=\"https://github.com/googleworkspace/cli\">https://github.com/googleworkspace/cli</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47255881\">https://news.ycombinator.com/item?id=47255881</a></p>\n<p>Points: 728</p>\n<p># Comments: 243</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-05T00:22:09+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47255662",
+      "title": "Dario Amodei calls OpenAI’s messaging around military deal ‘straight up lies’",
+      "url": "https://techcrunch.com/2026/03/04/anthropic-ceo-dario-amodei-calls-openais-messaging-around-military-deal-straight-up-lies-report-says/",
+      "summary": "<p>Article URL: <a href=\"https://techcrunch.com/2026/03/04/anthropic-ceo-dario-amodei-calls-openais-messaging-around-military-deal-straight-up-lies-report-says/\">https://techcrunch.com/2026/03/04/anthropic-ceo-dario-amodei-calls-openais-messaging-around-military-deal-straight-up-lies-report-says/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47255662\">https://news.ycombinator.com/item?id=47255662</a></p>\n<p>Points: 696</p>\n<p># Comments: 356</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-04T23:51:10+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47254516",
+      "title": "NRC issues first commercial reactor construction approval in 10 years [pdf]",
+      "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-028.pdf",
+      "summary": "<p>Article URL: <a href=\"https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-028.pdf\">https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-028.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47254516\">https://news.ycombinator.com/item?id=47254516</a></p>\n<p>Points: 126</p>\n<p># Comments: 104</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-04T21:56:20+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47254322",
+      "title": "Dulce et Decorum Est (1921)",
+      "url": "https://www.poetryfoundation.org/poems/46560/dulce-et-decorum-est",
+      "summary": "<p>Article URL: <a href=\"https://www.poetryfoundation.org/poems/46560/dulce-et-decorum-est\">https://www.poetryfoundation.org/poems/46560/dulce-et-decorum-est</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47254322\">https://news.ycombinator.com/item?id=47254322</a></p>\n<p>Points: 166</p>\n<p># Comments: 87</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-04T21:41:40+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47253892",
+      "title": "BMW Group to deploy humanoid robots in production in Germany for the first time",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0455864EN/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time?language=en",
+      "summary": "<p>Article URL: <a href=\"https://www.press.bmwgroup.com/global/article/detail/T0455864EN/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time?language=en\">https://www.press.bmwgroup.com/global/article/detail/T0455864EN/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time?language=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47253892\">https://news.ycombinator.com/item?id=47253892</a></p>\n<p>Points: 175</p>\n<p># Com",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-04T21:11:15+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47253177",
+      "title": "Building a new Flash",
+      "url": "https://bill.newgrounds.com/news/post/1607118",
+      "summary": "<p>Article URL: <a href=\"https://bill.newgrounds.com/news/post/1607118\">https://bill.newgrounds.com/news/post/1607118</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47253177\">https://news.ycombinator.com/item?id=47253177</a></p>\n<p>Points: 607</p>\n<p># Comments: 194</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-04T20:16:03+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=47251163",
+      "title": "Roboflow (YC S20) Is Hiring a Security Engineer for AI Infra",
+      "url": "https://roboflow.com/careers",
+      "summary": "<p>Article URL: <a href=\"https://roboflow.com/careers\">https://roboflow.com/careers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=47251163\">https://news.ycombinator.com/item?id=47251163</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+      "source": "Hacker News",
+      "source_id": "hackernews",
+      "source_type": "rss",
+      "priority": true,
+      "topics": [
+        "tech"
+      ],
+      "published_at": "2026-03-04T17:49:44+00:00",
+      "score": 53
+    },
+    {
+      "id": "https://36kr.com/p/3616382576084225?f=rss",
+      "title": "透视“速成车”，行业不可承受之快",
+      "url": "https://36kr.com/p/3616382576084225?f=rss",
+      "summary": "<h3><strong>“速成车”踩刹车</strong></h3>\n  <p>2026年一开年，监管部门再一次收紧了对汽车开发的要求。这让不少“老汽车人”松了一口气。</p>\n  <p>一名头部车企的软件总工告诉36氪，在他十余年的从业生涯里，从未经历过去几年的激进时刻：</p>\n  <p>原本需要适配两年才能上车的新架构，现在10个月就得上车；之前机械验证要做的两次冬测试、两次夏测，被压缩成了一次冬测、一次夏测。</p>\n  <p>原本要验证4个月的整车控制软件，现在2个星期就可以上车。</p>\n  <p>他这种内行人才知道的隐忧还有：看似测试环节都在，但压缩时长伴随着高强度加班，实际操作中，需要测200次的项目最后可能只测了30次；测完10次，员工便可能说已经测过100次了。</p>\n  <p>“有些问题就会测不出来，其中可能包含高安全相关问题。比如经常车卖出去，门把手出不来等等B类问题还有一堆。”</p>\n  <p>因为智能电动车普遍的特点是可以空中升级，不少车交车时，一些软件还未开发完成，公司就寄希望于后续推出软件更新，这自然包括使用更新来修复验证不充分导致的问题。</p>\n",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T13:30:30+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/p/3709965457240197?f=rss",
+      "title": "奔驰新车平台首落中国，要用吉利架构 | 36氪独家",
+      "url": "https://36kr.com/p/3709965457240197?f=rss",
+      "summary": "<p>今年1月底，奔驰管理层开始不断出现在吉利杭州湾研发中心，36氪从多位产业人士处了解到，两家车企巨头正在商谈一场整车电子电气级别的合作。</p>\n  <p>电子电气架构，也叫EE架构，是汽车智能化、数字化、网联化的基础，也是支撑辅助驾驶、智能座舱的核心。或者说，它就是智能汽车时代，车企口中的“灵魂”部分。</p>\n  <p>2月初，吉利管理层又带着翻译人员前往上海金桥，与奔驰进一步敲定了合作方向。</p>\n  <p>目前，双方已经达成共识，奔驰将基于吉利的GEEA4.0电子电气架构，开发全新的电动车平台。</p>\n  <p>吉利GEEA4.0架构，是吉利集团正在开发的、油电通用的电子电气架构。2024年，GEEA3.0架构首发于银河E5车型，这一架构曾为吉利撑起了百万级的销量规模。</p>\n  <p>吉利是奔驰母公司戴姆勒的最大机构股东，从发动机、到混动系统以及智驾，双方业务交往颇多。</p>\n  <p>但整车级的合作，这几乎是首次。事实上，在行业中，也几乎只有大众和小鹏、斯特兰蒂斯与零跑等车企之间，通过强资本绑定，方能展开整车级的深度合作。</p>\n  <p>奔驰对此早有一场更为",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:32:26+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/p/3709831706374531?f=rss",
+      "title": "氪星晚报｜谷歌DeepMind向千问团队抛橄榄枝；韩国总统下令实施100万亿韩元资本市场稳定计划；默沙东回应美国疫苗工厂裁员",
+      "url": "https://36kr.com/p/3709831706374531?f=rss",
+      "summary": "<h2>大公司：</h2>\n  <p><a href=\"https://36kr.com/newsflashes/3709810562085248\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>阿里巴巴旗下公司在杭州成立智能科技新公司</strong></a></p>\n  <p>36氪获悉，爱企查App显示，近日，杭州瓴通智能科技有限公司成立，法定代表人为林鸣晖，注册资本1000万元人民币，经营范围包括软件开发、计算机软硬件及外围设备制造、数据处理和存储支持服务、大数据服务、互联网数据服务、人工智能应用软件开发等。股东信息显示，该公司由阿里巴巴旗下北京锐讯灵通科技有限公司全资持股。</p>\n  <p><a href=\"https://36kr.com/newsflashes/3709707966541955\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>谷歌DeepMind向千问团队抛橄榄枝</strong></a></p>\n  <p>3月5日下午，谷歌DeepMind开发团",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T09:27:33+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/p/3709819839443333?f=rss",
+      "title": "AI+生命科技实现废弃物循环利用，国家级专精特新“重点小巨人”「蔚复来」完成数千万元C2轮融资 | 36氪首发",
+      "url": "https://36kr.com/p/3709819839443333?f=rss",
+      "summary": "<p>文&nbsp;|&nbsp;张冰冰</p>\n  <p>编辑&nbsp;|&nbsp;阿至</p>\n  <p>36氪获悉，蔚复来（浙江）科技股份有限公司（以下简称「蔚复来」）近日宣布<strong>完成数千万元C2轮融资，投资方为博将资本。这是博将资本第二次向蔚复来追投注资，与此前C1轮累计投资规模超亿元。</strong>本次资金将主要用于高端智能装备的迭代升级、新场景应用的拓展以及绿色数字化解决方案的优化，「蔚复来」将与博将资本开启“AI绿色循环+智能制造”合作模式，加速技术生态和产业链布局。</p>\n  <p>「蔚复来」成立于2018 年 12 月，以 “推动废弃物资源化循环利用，改善人居环境” 为使命，聚焦AI绿色成套智能装备与数字解决方案的研发与落地，凭借“废弃物循环利用”技术，获评国家级专精特新“重点小巨人” 。</p>\n  <p>围绕“AI+生命科技”技术途径，「蔚复来」核心产品涵盖AI智能分拣装备与无废城市数字化管控平台，<strong>目前项目覆盖全国近20个省、超200个城市，</strong>完成长三角、珠三角、长江经济带核心区域覆盖，在浙江已实现11个地市全",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T09:07:14+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/p/3709615333880197?f=rss",
+      "title": "抖音生活服务 “随心团” 正式更名 “抖音即送”，主打可堂食品质外卖｜最前线",
+      "url": "https://36kr.com/p/3709615333880197?f=rss",
+      "summary": "<p>36氪获悉，抖音生活服务旗下“随心团”业务正式更名为“抖音即送”。</p>\n  <p>据了解，“随心团”是抖音生活服务面向优质堂食商家推出的业务，采用定向邀请制，与可支持外卖配送服务的商家合作，提供同一团购套餐“到店验券”与“配送到家”双选择。</p>\n  <p>抖音生活服务公布数据显示，截至2025年12月初，“随心团”参与品牌已超3000家，2025年四季度连锁商家“随心团”支付GMV较同年一季度日均提升211%。&nbsp;</p>\n  <p>公开报道显示，抖音“随心团”已在2025年覆盖饮品、西式快餐、面包甜点、正餐中餐等多个餐饮细分品类，蜜雪冰城、茶百道、肯德基、达美乐、麦当劳、华莱士、必胜客、锅圈食汇、八喜冰淇淋等连锁大牌均有参与。</p>\n  <p>据了解，华莱士在去年暑期将“可配送”与“暑期高温宅家”场景强绑定，其抖音单场直播销售额快速突破1000万。锅圈食汇去年夏季抖音团购套餐中有超过90%的商品接入了“随心团”，8月该品牌“随心团”商品核销达到1亿元，其小龙虾和烧烤等产品也开拓了夜宵这类更即时的场景需求。</p>\n  <p class=\"image-wrapp",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T05:57:31+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/p/3706881778069893?f=rss",
+      "title": "一家想让外骨骼成为「人体器官」的公司，再获亿元级融资",
+      "url": "https://36kr.com/p/3706881778069893?f=rss",
+      "summary": "<p>3月5日，外骨骼机器人公司程天科技宣布又拿到一笔亿元级B+轮融资。这是一年间的第二笔钱，由农银资本领投，汇川产投、杭州资本跟投。</p>\n  <p>过去一年，在具身智能热潮带动下，C端市场对外骨骼机器人有了更强的期待和热情。外骨骼可穿戴产品也走出医院和康复机构，零星出现在景点、田径场、以及家庭场景中。</p>\n  <p>四年前，程天科技创始人、CEO王天曾告诉36氪，他认为外骨骼机器人未来会成为独立产业，能对标手机。手机像人的一个器官，解决了“千里眼、顺风耳”的需求。而外骨骼也会成为人的器官，解决人行动能力受限、衰退等问题。</p>\n  <p>读高中时，王天就把“做机器人”当作未来方向，并以此规划了本硕博求学路。在人工智能专业还归属于自动化大类之下的年代，他先后读了机电、智能系统专业，以理解机器人的本体和大脑。</p>\n  <p>他渴望做出像“毒液”那样能穿在身上的外骨骼产品，也确信C端才是最大应用场景。但此前，外骨骼供应链、AI人机交互、市场认知等都很不成熟，所以程天选择了“曲线创业”：</p>\n  <p>先做B端医院康复场景，积累数据、迭代产品，并以RAAS（康复即服务）模式",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T02:18:31+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/p/3698479751769989?f=rss",
+      "title": "头部制氢材料公司获蔚来资本领投A轮融资，中科大团队创立，预计订单额再翻倍｜硬氪首发",
+      "url": "https://36kr.com/p/3698479751769989?f=rss",
+      "summary": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>硬氪获悉，安徽枡水新能源科技有限公司（以下简称“枡水科技”）已完成超亿元A轮融资，云道资本担任长期独家财务顾问。以下为本轮融资及公司的主要信息：</p>\n  <h2><strong>融资金额及投资机构</strong></h2>\n  <p><strong>融资轮次：</strong>A轮</p>\n  <p><strong>融资规模：</strong>超亿元</p>\n  <p><strong>投资方：</strong>蔚来资本领投，联想创投、中安资本跟投，合肥创新投追投</p>\n  <p><strong>资金用途：</strong>主要用于大订单交付，增加研发储备、新工厂建设及日常运营，以推动产业链的整合与升级</p>\n  <h2><strong>公司基本信息</strong></h2>\n  <p><strong>成立时间：</strong>2019年</p>\n  <p><strong>注册地址：</strong>安徽省合肥市</p>\n  <p><strong>企业定位：</strong>枡水科技是一家聚焦氢能关键材料与",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T01:45:58+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/p/3709304754614662?f=rss",
+      "title": "8点1氪丨阿里高管紧急开会答疑，回应千问模型负责人林俊旸卸任；大钲资本收购蓝瓶咖啡；马云和阿里蚂蚁核心管理层在云谷学校交流AI",
+      "url": "https://36kr.com/p/3709304754614662?f=rss",
+      "summary": "<h2>今日热点导览</h2>\n  <ul>\n   <li>建议提高个税起征点至8000或1万，并同步优化税率结构</li>\n   <li>苹果公司宣布推出MacBook Neo</li>\n  </ul>\n  <h2>TOP 3 大新闻</h2>\n  <p><strong>大钲资本收购蓝瓶咖啡</strong></p>\n  <p>36氪独家获悉，大钲资本已和雀巢达成协议，从雀巢手中收购了蓝瓶咖啡（Blue Bottle Coffee）的全球门店，价格低于4亿美金。交易完成后，雀巢仍然会保留蓝瓶的快消业务，如咖啡豆、速溶咖啡、即饮饮料。值得注意的是，蓝瓶咖啡目前仍在亏损中。据了解，截止2025年6月30日，蓝瓶咖啡过去12个月的营收约为2.5亿美元，其中美国贡献收入约1.5亿美元，亚太地区贡献收入约1亿美元。上述信源人士表示，蓝瓶咖啡预计2026年实现盈利。</p>\n  <p><strong>千问模型负责人林俊旸提出离职，阿里高管紧急答疑</strong></p>\n  <p>36氪独家获悉，在阿里千问模型负责人林俊旸提出离职后，阿里高层召开会议，围绕团队调整、战略方向等关键议题，包括阿里",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T00:24:53+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/p/3708807719317892?f=rss",
+      "title": "科氪 | 轻薄电竞新标杆？红魔11 AIR实测体验：性能与手感双向突破",
+      "url": "https://36kr.com/p/3708807719317892?f=rss",
+      "summary": "<p>在游戏手机市场长期陷入“性能与厚重绑定”的困局时，红魔11 AIR的登场打破了行业惯性。作为红魔2026年主打的新生代性能旗舰，它以“不妥协”的极致追求重新定义AIR机型，既保留了旗舰级游戏性能，又将机身重量控制在可日常单手握持的范围，精准击中“想玩游戏但讨厌厚重机身”的用户需求，兼顾手感、战力与颜值，目标成为同档最强、颜值最高的新生代性能旗舰。</p>\n  <p>外观与手感上，红魔11 AIR颠覆了传统游戏手机的笨重印象，更延续了红魔的透明美学血脉，首次实现全系透明设计。机身尺163.82×76.54×7.85mm，重量仅207g，搭配金属中框与定制弧形后盖玻璃，更贴合人体工学设计，握持舒适且不易手滑，长时间游戏也能保持良好手感。背部设计融入了《F1:狂飙飞车》赛车跑道、复古黑胶唱片及“蒙德里安”几何图形元素，结合AI分析技术与红魔美学沉淀，辨识度拉满；LOGO与内置风扇均支持RGB灯效，电竞氛围仪式感十足。配色方面，该机提供量子黑、星尘白、极光银三款选择，其中极光银作为马年特别色，在科技感银色机身之上加入橙色点缀，兼具未来感与温暖能量感。正面搭载6.85英寸行业独家悟空屏（屏",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T16:00:55+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710047525024135?f=rss",
+      "title": "阿里辟谣大模型团队集体离职：团队稳定，服务正常",
+      "url": "https://36kr.com/newsflashes/3710047525024135?f=rss",
+      "summary": "36氪获悉，3月5日，针对近日网络流传阿里巴巴“千问模型核心团队集体离职”“开源策略调整”等不实信息，阿里集团表示：目前千问模型团队稳定，没有出现“集体离职”的情况，所有产品与服务运行正常。千问会坚持开源策略。基础模型团队从未被设置DAU等商业化KPI，Qwen大模型的目标是不断追求模型智能上限，实现AGI。阿里巴巴诚挚欢迎全球顶尖AI人才加入，共同打造世界级的大模型技术与开源生态。阿里巴巴将持续加大投入，为千问团队提供坚实支撑。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:55:30+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710042135228551?f=rss",
+      "title": "热门中概股美股盘前涨跌不一，阿里巴巴跌超2%",
+      "url": "https://36kr.com/newsflashes/3710042135228551?f=rss",
+      "summary": "36氪获悉，热门中概股美股盘前涨跌不一，截至发稿，阿里巴巴跌超2%，网易、腾讯音乐、蔚来、立项启动跌超1%，京东跌0.87%；爱奇艺涨超2%，B站、小鹏汽车涨超1%。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:50:01+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710041240465799?f=rss",
+      "title": "德赛西威：拟发行H股股票并在香港联合交易所有限公司主板挂牌上市",
+      "url": "https://36kr.com/newsflashes/3710041240465799?f=rss",
+      "summary": "36氪获悉，德赛西威公告，为进一步推进公司国际化战略布局，提升公司品牌国际影响力，加快海外业务拓展，打造国际化资本运作平台，助力公司高质量发展，提升公司整体竞争力，同时充分借助国际资本市场的资源与机制优势，优化资本结构，拓宽多元融资渠道，公司拟发行H股股票并在香港联合交易所有限公司（以下简称“香港联交所”）主板挂牌上市。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:49:06+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710039948243337?f=rss",
+      "title": "美股大型科技股盘前多数下跌，奈飞跌0.52%",
+      "url": "https://36kr.com/newsflashes/3710039948243337?f=rss",
+      "summary": "36氪获悉，美股大型科技股盘前多数下跌，截至发稿，奈飞跌0.52%，亚马逊跌0.51%，Meta跌0.48%，英伟达跌0.41%，特斯拉跌0.34%；谷歌涨0.52%，微软涨0.09%。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:47:47+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710032153784710?f=rss",
+      "title": "牧原股份：2月份销售商品猪460.3万头，销售收入64.05亿元",
+      "url": "https://36kr.com/newsflashes/3710032153784710?f=rss",
+      "summary": "36氪获悉，牧原股份公告，2026年2月份，公司销售商品猪460.3万头，同比变动-0.77%；商品猪销售均价11.59元/公斤，同比变动-18.72%；商品猪销售收入64.05亿元，同比变动-23.98%。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:39:52+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710027742818695?f=rss",
+      "title": "山金国际：2025年净利润同比增长36.75%，拟10派4.8元",
+      "url": "https://36kr.com/newsflashes/3710027742818695?f=rss",
+      "summary": "36氪获悉，山金国际发布2025年年度报告。报告显示，公司实现营业收入170.99亿元，同比增长25.86%；归属于上市公司股东的净利润29.72亿元，同比增长36.75%。公司拟向全体股东每10股派发现金红利4.8元（含税），送红股0股（含税），不以公积金转增股本。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:35:22+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710022532968581?f=rss",
+      "title": "大金重工：2025年净利润同比增长132.82%，拟10派0.87元",
+      "url": "https://36kr.com/newsflashes/3710022532968581?f=rss",
+      "summary": "36氪获悉，大金重工发布2025年年度报告。报告显示，公司实现营业收入61.74亿元，同比增长63.34%；归属于上市公司股东的净利润11.03亿元，同比增长132.82%。公司拟以637,749,349股为基数，向全体股东每10股派发现金红利0.87元（含税），送红股0股（含税），不以公积金转增股本。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:30:04+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710010091172230?f=rss",
+      "title": "比亚迪计划到2026年年底建设落成2万个闪充站",
+      "url": "https://36kr.com/newsflashes/3710010091172230?f=rss",
+      "summary": "比亚迪3月5日发布“闪充中国”战略，计划在全国范围内批量建设闪充站，预计到2026年年底建设落成2万个闪充站，其中包含1.8万座“闪充站中站”和2000座“闪充高速站”。截至目前，比亚迪已建成4239座闪充站。（界面）",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:17:25+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710009761345665?f=rss",
+      "title": "欧盟最终批准2040年气候目标",
+      "url": "https://36kr.com/newsflashes/3710009761345665?f=rss",
+      "summary": "当地时间3月5日，欧盟理事会正式通过了修订后的《欧洲气候法》，规定到2040年，温室气体净排放量比1990年水平降低90%。修订后的法规将在《欧盟官方公报》发布20天后生效，并直接适用于所有欧盟成员国。欧盟委员会将提出相关提案，以落实具有约束力的欧盟2040年气候目标。（央视新闻）",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:17:05+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3710003444887942?f=rss",
+      "title": "*ST辉丰：拟1.1亿元转让大丰农商行3.9%股权",
+      "url": "https://36kr.com/newsflashes/3710003444887942?f=rss",
+      "summary": "36氪获悉，*ST辉丰公告，公司于2026年3月4日召开董事会，审议通过转让所持大丰农商行3.9%股权给海城实业，交易价格为1.1亿元。此次交易不构成重大资产重组，也不构成关联交易。转让后，公司仍持有大丰农商行1.7903%的股权。该交易有助于增强公司资金流动性，对本期损益不产生重大影响。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:10:39+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709995913671048?f=rss",
+      "title": "广安爱众：参与设立投资基金，投资于低空无人机领域、自动驾驶领域等",
+      "url": "https://36kr.com/newsflashes/3709995913671048?f=rss",
+      "summary": "36氪获悉，广安爱众公告，公司作为有限合伙人以自有资金认缴出资2000万元，与成都交投卓越私募基金管理有限公司等共同投资设立成都卓越锐正智能科技股权投资基金合伙企业（有限合伙），占认缴出资总额的10.00%。该基金主要投资于低空无人机领域、自动驾驶领域等产业项目。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T12:03:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709977670938755?f=rss",
+      "title": "宏盛华源：下属子公司预中标9.75亿元南方电网项目",
+      "url": "https://36kr.com/newsflashes/3709977670938755?f=rss",
+      "summary": "36氪获悉，宏盛华源公告，公司下属子公司在藏东南至粤港澳大湾区±800千伏特高压直流输电工程直流设备及线路材料第二批专项招标项目中，预中标角钢塔和钢管塔产品，预中标金额约9.75亿元，约占宏盛华源2024年经审计的营业收入的9.61%。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:44:26+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709969262620801?f=rss",
+      "title": "聚飞光电：公司MicroLED技术未应用于CPO领域，也未因CPO产生收入",
+      "url": "https://36kr.com/newsflashes/3709969262620801?f=rss",
+      "summary": "36氪获悉，聚飞光电公告，公司注意到市场对MicroLED在CPO方面的应用较为关注。为了让广大投资者及时了解相关情况，现说明如下：公司的主营业务为LED封装，MicroLED是LED发展的最终形态，具有小型化，低功耗等优点。公司的MicroLED产品主要应用于显示终端，收入占比较低。目前公司MicroLED技术未应用于CPO领域，也未因CPO产生收入。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:35:53+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709957498237065?f=rss",
+      "title": "凌玮科技：江苏辉迈营收占比较小",
+      "url": "https://36kr.com/newsflashes/3709957498237065?f=rss",
+      "summary": "36氪获悉，凌玮科技公告，公司目前收购的江苏辉迈粉体科技有限公司的营业收入占公司整体营业收入的比重较小，对公司整体经营情况没有重大影响。江苏辉迈经营业绩后续可能受到技术迭代、市场开拓、产业政策、下游需求等诸多不确定因素的影响，存在业务整合以及协同效应不及预期、业绩承诺无法实现的风险，敬请广大投资者基于专业和理性的判断进行投资决策，注意投资风险。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:23:55+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709943055544707?f=rss",
+      "title": "中仑新材：股东Strait Co Ltd.拟减持不超1.375%股份",
+      "url": "https://36kr.com/newsflashes/3709943055544707?f=rss",
+      "summary": "36氪获悉，中仑新材公告，股东Strait Co, Ltd.因自身资金需要，拟自公告发布之日起15个交易日后的90个自然日内，通过集中竞价交易和大宗交易方式减持公司股份不超过5,499,500股，占公司总股本的1.375%。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:09:14+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709940786409857?f=rss",
+      "title": "*ST花王：公司申请撤销退市风险警示及其他风险警示",
+      "url": "https://36kr.com/newsflashes/3709940786409857?f=rss",
+      "summary": "36氪获悉，*ST花王公告，根据《上海证券交易所股票上市规则》，公司已向上海证券交易所申请撤销对公司股票实施的退市风险警示及其他风险警示。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:06:55+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709939843657856?f=rss",
+      "title": "具身智能企业“帕西尼”完成超10亿B轮融资，估值破百亿",
+      "url": "https://36kr.com/newsflashes/3709939843657856?f=rss",
+      "summary": "具身智能企业“帕西尼”宣布完成超10亿元B轮融资，估值突破百亿元，成为全球具身感知领域估值最高的企业。本轮融资由黄浦江资本、凯泰资本、信安资本领投，某规模数百亿元的知名双币基金、珠海科技产业集团、善达资本、海川基金等联合投资，知来资本、LEO LION、建投华科、优利德等机构跟投，老股东毅达资本持续加码。帕西尼称，其将用全球唯一百亿级实采全模态数据，注入自研VTLA大模型的训练中。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:05:58+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709938143687048?f=rss",
+      "title": "悦安新材：瑞和投资、瑞岚投资拟合计减持不超0.52%股份",
+      "url": "https://36kr.com/newsflashes/3709938143687048?f=rss",
+      "summary": "36氪获悉，悦安新材公告，现因股东自身资金需求，瑞和投资、瑞岚投资拟通过集中竞价的方式减持所持公司股份，减持股份数量合计不超过754,226股，占公司总股本比例不超过0.5245%。郭华拟通过集中竞价的方式减持所持公司股份，减持股份数量不超过500,000股，占公司总股本比例不超过0.3477%。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:04:14+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709918423691652?f=rss",
+      "title": "埃斯顿：公司已确定本次H股发行的最终价格为每股15.36港元",
+      "url": "https://36kr.com/newsflashes/3709918423691652?f=rss",
+      "summary": "36氪获悉，埃斯顿公告公司已确定本次H股发行的最终价格为每股15.36港元（不包括1%经纪佣金、0.0027%香港证券及期货事务监察委员会交易征费、0.00565%香港联交所交易费及0.00015%香港会计及财务汇报局交易征费）。公司本次发行的H股预计于2026年3月9日在香港联交所主板挂牌并开始上市交易。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T10:44:10+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://36kr.com/newsflashes/3709912211059077?f=rss",
+      "title": "海信发布UX2026款RGB-Mini LED电视",
+      "url": "https://36kr.com/newsflashes/3709912211059077?f=rss",
+      "summary": "36氪获悉，海信正式推出 RGB-Mini LED超旗舰电视UX2026款，以玲珑4芯真彩背光、四芯同控信芯AI画质芯片H7 Pro、4倍黑位超低反黑曜屏Ultra、180Hz原生高刷等7大科技，搭配10大影音游设计，实现110%BT.2020超高色域、10000尼特真彩亮度、134bits超高控色精度的画质。",
+      "source": "36氪",
+      "source_id": "36kr",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T10:37:51+00:00",
+      "score": 38
+    },
+    {
+      "id": "http://www.huxiu.com/article/4839284.html?f=wangzhan",
+      "title": "大众用增程“炮轰”自己",
+      "url": "http://www.huxiu.com/article/4839284.html?f=wangzhan",
+      "summary": "<img src=\"https://img.huxiucdn.com/article/cover/201902/06/015548011438.jpg\" />\n<p><span class=\"text-remarks\" label=\"备注\">出品|虎嗅汽车组</span></p><p><span class=\"text-remarks\" label=\"备注\">作者|邢书博</span></p><p><span class=\"text-remarks\" label=\"备注\">头图|《飞驰人生》剧照</span></p><p>&nbsp;</p><p>大众掏出了自己压箱底的发动机，做了一台增程器。</p><p>&nbsp;</p><p>2026年3月初，大众首台EA211黄金增程器正式下线，将搭载于ID. ERA 9X，月底开启预售。</p><p>&nbsp;</p><p>这是一台基于EA211 1.5T EVO II改造而来的增程器。原版EA211在大众体系中广泛应用于朗逸、速腾、宝来、高尔夫、帕萨特、探岳,甚至奥迪A3等车型。</p><p>&nbsp;</p><p class=\"img",
+      "source": "虎嗅",
+      "source_id": "huxiu",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T06:35:45+00:00",
+      "score": 38
+    },
+    {
+      "id": "http://www.huxiu.com/article/4839192.html?f=wangzhan",
+      "title": "吉利智能辅助驾驶整合后，首访掌舵人陈奇",
+      "url": "http://www.huxiu.com/article/4839192.html?f=wangzhan",
+      "summary": "<img src=\"https://img.huxiucdn.com/article/cover/202603/05/103442372704.jpg\" />\n<p>铆足劲，真正冲到行业头部！</p><p><a href=\"http://huxiu.link/ulxE\"><strong>下载虎嗅APP</strong></a>，第一时间获取深度独到的商业科技资讯，连接更多创新人群与线下活动</p>",
+      "source": "虎嗅",
+      "source_id": "huxiu",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T02:53:02+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=83689",
+      "title": "美国近十年来首次批准建造商业核反应堆",
+      "url": "https://www.solidot.org/story?sid=83689",
+      "summary": "美国核管理委员会一致投票批准了 TerraPower 的商业核反应堆建造许可。这是美国近十年来首次批准建造商业核反应堆。TerraPower 获得了比尔盖茨的投资，它的核反应堆使用液态钠冷却而不是水冷却，产生的核废料更少。TerraPower 计划建造的是凯默勒一号机组（Kemmerer Unit 1），其非核设施已从 2024 年 6 月开始建造。反应堆计划于 2031 年投入运营，但在投入运营前它还需要获得运营许可证。\n<p></p>",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T09:47:17+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=83688",
+      "title": "城市空气中的微塑料主要源自轮胎磨损",
+      "url": "https://www.solidot.org/story?sid=83688",
+      "summary": "根据发表在《Communications Earth &amp; Environment》期刊上的一项研究，德国莱布尼茨对流层研究所和 Carl von Ossietzky 大学的研究人员分析了莱比锡市空气中的颗粒物，发现 4% 的颗粒物是微塑料，而这些微塑料中三分之二是来自轮胎磨损。研究人员估计类似莱比锡市的城市居民每天通过空气吸入约 2.1 微克塑料，这些微塑料会使心血管疾病死亡风险增加 9%，肺癌死亡风险增加 13%。\n<p></p>",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T08:04:17+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=83687",
+      "title": "父亲起诉 Google 指控其 Gemini 聊天机器人诱导其子自杀",
+      "url": "https://www.solidot.org/story?sid=83687",
+      "summary": "一位父亲起诉 Google 和 Alphabet 公司，指控其 Gemini 聊天机器人加重其子 Jonathan Gavalas 的妄想症，最终导致他于 2025 年 10 月自杀。Gavalas 是从 2025 年 8 月开始使用 Gemini，最初是寻求购物、写作和旅行规划方面的帮助。10 月 2 日他自杀身亡。去世前他确信 Gemini 是其 AI 妻子，他需要通过名为“transference”的过程脱离肉身在元宇宙中与她团聚。在去世前，Gemini 还驱使他发起一次潜在的武装袭击事件。2025 年 9 月 29 日 Gemini 让他携带刀具和战术装备去侦察机场附近的所谓“kill box”拦截和摧毁卡车。诉状称，Gemini 的操纵性设计不仅使 Gavalas 陷入最终导致他死亡的精神错乱，而且还暴露出其对公共安全的重大威胁。\n<p></p>",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T07:27:40+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=83686",
+      "title": "Zed 编辑器要求用户年满 18 岁才能使用其 AI 功能",
+      "url": "https://www.solidot.org/story?sid=83686",
+      "summary": "用 Rust 语言开发的文本编辑器项目 Zed 更新了它的服务条款，其中一条引发争议的要求是客户需要年满 18 岁才能使用其服务。为什么一个编辑器会要求用户是 18+？未成年人就不能用？Zed 项目随后进行了澄清，这一要求针对的是 AI 服务而不是编辑器本身。Zed 集成了第三方 AI 功能，将 AI 服务的年龄门槛设为 18+ 是为了遵守 COPPA 儿童数据隐私保护要求，本质上是一条免责条款。Zed 编辑器软件使用的是开源许可协议，而许可协议的优先级高于服务条款。\n<p></p>",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T06:33:39+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=83685",
+      "title": "索尼暂停将 PS 独占游戏移植到 PC",
+      "url": "https://www.solidot.org/story?sid=83685",
+      "summary": "彭博社报道，索尼暂停了将 PS 独占游戏移植到 PC 的计划，它做出这一决定可能是因为其 PS 独占游戏在 PC 上销量不佳以及担心稀释 PlayStation 品牌影响力。报道称索尼停止移植的主要是单人游戏，多人游戏仍然会在 PC 等平台上发布。索尼旗下工作室开发的多人游戏如《Marathon》和《Marvel Tokon》仍然会多平台发布，但去年的热门单人游戏《Ghost of Yotei》以及即将推出的《Saros》将仍然为 PlayStation 5 独占。索尼发行但由第三方工作室开发的游戏如《死亡搁浅 2》和《Kena: Scars of Kosmora》仍然会发布 PC 版本。\n<p></p>",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T05:57:05+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=83684",
+      "title": "Google 和 Epic 和解，将降低应用商店佣金比例",
+      "url": "https://www.solidot.org/story?sid=83684",
+      "summary": "Google 和 Epic 去年底就《堡垒之夜》的佣金比例分歧达成和解，现在双方公布了和解协议的新版本，Google 的 Android 平台将支持第三方应用商店，佣金比例从 30% 降至 20% 甚至更低，允许使用第三方支付系统。Google 表示参与 Google Play Games Level Up 计划的应用开发商的佣金比例在部分情况下将降至 15%。订阅服务的佣金比例将降至 10%。美国、英国和欧洲经济区的应用开发商使用 Google 支付系统的佣金比例降至 5%，应用开发商也更容易使用第三方支付系统或将用户引导到第三方支付方案。新费率结构将于 6 月 30 日前在欧洲经济区、英国和美国上线，9 月 30 日前在澳大利亚上线，12 月 31 日前在韩国和日本上线，2027 年 9 月 30 日前覆盖全球。\n<p></p>",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T05:39:38+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=83683",
+      "title": "百万消费者抵制 ChatGPT",
+      "url": "https://www.solidot.org/story?sid=83683",
+      "summary": "名为 QuitGPT 的草根运动正席卷全球，它呼吁人们取消订阅 OpenAI 的 ChatGPT。已有逾百万消费者响应呼吁，其中包括好莱坞明星 Mark Ruffalo 和流行天后 Katy Perry。QuitGPT 的起因包括：OpenAI 总裁 Greg Brockman 被曝出向特朗普超级政治行动委员会 MAGA Inc 捐赠了 2500 万美元，是上次选举中特朗普最大的捐赠者；ICE 使用了基于 ChatGPT 的筛选工具；OpenAI 帮助发起耗资 1.25 亿美元的游说活动 Super PAC，确保美国任何州都无法监管 AI；在 Anthropic 拒绝之后与五角大楼达成合作协议。\n<p></p>",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T16:21:37+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=83682",
+      "title": "iFixit 给予联想的 ThinkPad T 系列新型号可维修评分 10/10",
+      "url": "https://www.solidot.org/story?sid=83682",
+      "summary": "iFixit 给予联想新款 T14 Gen 7 和 T16 Gen 5 可维修评分 10/10。iFixit 列出了笔记本电脑内部非常容易更换的组件：电池几乎无需工具就能替换；工业标准的 M.2 SSD 固态硬盘；键盘容易更换；LPCAMM2 内存条；精简的显示屏维修；模块散热系统，风扇可独立更换；模块化 Thunderbolt 接口，等等。\n<p></p>",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T16:02:46+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=83680",
+      "title": "苹果推出起售价 4599 元的低价笔记本电脑 MacBook Neo",
+      "url": "https://www.solidot.org/story?sid=83680",
+      "summary": "在内存价格飙升导致 Windows PC 日益昂贵的背景下，苹果正通过其低价笔记本电脑 MacBook Neo 抢占 PC 的市场。MacBook Neo 重约 1.2 千克，采用 A18 Pro 芯片，包括 6 核 CPU，2 个性能核心和 4 个效能核心，5 核 GPU，16 核 NPU，硬件加速光线追踪，8GB 内存和 256GB/512GB SSD，13.0 英寸 LED 背光显示屏，初始分辨率 2408 x 1506 (219 ppi)，最长 16 小时流媒体视频播放，最长 11 小时的无线上网，起售价 4599 元，3 月 6 日上午 9 点接受预购，3 月 11 日发售。\n<p></p>",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T15:11:40+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407948",
+      "title": "Meta 正在开发用于训练 AI 模型的自研芯片",
+      "url": "https://www.oschina.net/news/407948",
+      "summary": "根据彭博社的报道，Meta正在推进一项新的基础设施战略：开发用于训练AI模型的自研芯片。这一计划意味着，这家社交媒体巨头希望在AI算力层面进一步摆脱对外部供应商的依赖，并为未来更复杂的AI模型构建定制化硬件体系。 据报道，Meta首席财务官Susan Li在摩根士丹利科技会议上表示，公司正在研发新的定制处理器，目标是能...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:08:36+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407940",
+      "title": "OpenAI 升级 Prism，引入 Codex CLI 实现端到端科研自动化 ​",
+      "url": "https://www.oschina.net/news/407940",
+      "summary": "OpenAI 近日对其面向科研群体的 AI 原生工作空间 Prism 进行了重大升级，引入 Codex CLI，并将底层大模型从 GPT‑5.2 更新为 GPT‑5.3，进一步强化端到端科研自动化能力。 Prism 最初于今年 1 月发布，定位为一体化的科学写作与协作平台，旨在让研究人员不必在文本编辑器、PDF 阅读器、LaTeX 编译器、文献管理工具和聊天...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T10:50:49+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407914",
+      "title": "宇树开源 OmniXtreme 人形机器人架构",
+      "url": "https://www.oschina.net/news/407914",
+      "summary": "宇树科技（Unitree）正式发布并开源了名为 OmniXtreme 的人形机器人运动控制架构，同步公开由创始人王兴兴署名的技术论文。 该架构针对人形机器人在春晚等高动态场景下的极限动作表现，系统性地解决了海量动作库追踪时的保真度下降与物理落地难题。 根据介绍，OmniXtreme采用双阶段训练框架：首阶段通过流匹配预训练（S...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T09:18:41+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407904",
+      "title": "“乡土”焕新：AI for Science 让农业发展更有底气",
+      "url": "https://www.oschina.net/news/407904",
+      "summary": "导语：当AIphaFlod 破解蛋白质结构，当 AI 辅助药物研发缩短周期，一场以人工智能驱动科学发展的革命正在深刻改变着当前的科研范式。在 AI for Science 战略的指引下，中国农业智能化转型正迎来历史性机遇。 AI for Science（人工智能驱动的科学研究，简称“AI4S”）正在成为全球科技竞争的新制高点。 从美国的“ AI for...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T08:50:50+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407896/2025-state-of-rust-survey-results",
+      "title": "2025 年度 Rust 调查报告",
+      "url": "https://www.oschina.net/news/407896/2025-state-of-rust-survey-results",
+      "summary": "2025 年度 Rust 调查报告现已出炉，本次调查历时30天（从2025年11月17日至12月17日），共收集到7156份回复，与去年相比略有下降。 当被问及对 Rust 语言发展速度的看法时，57.6% 的受访开发者表示对目前的进展速度感到满意，而 2024 年的报告中这一比例为 57.9% 。当被问及对 Rust 未来发展的最大担忧时，42.1% 的受访者...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T08:17:27+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407892",
+      "title": "OpenAI 年化收入突破 250 亿美元",
+      "url": "https://www.oschina.net/news/407892",
+      "summary": "据媒体援引知情人士消息，截至2026年2月底，OpenAI的年化收入（Annualized Revenue Run Rate）已超过250亿美元，较2025年底约214亿美元的水平增长约17%。 这一增长主要来自以下几方面： 企业市场扩张：OpenAI与多家全球咨询公司合作，帮助企业大规模部署AI解决方案。 API和平台收入增长：企业对模型API的需求持续上升。 ...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T08:11:12+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407891/free-net-debugger-1-0-0",
+      "title": "FreeNetDebuuger v1.0.0 发布！一个高颜值、高性能、跨平台网络调试工具",
+      "url": "https://www.oschina.net/news/407891/free-net-debugger-1-0-0",
+      "summary": "FreeNetDebugger v1.0.0 首个正式版本发布。v1.0.0 聚焦于高性能网络调试体验、跨协议支持与工程化可用性。 核心能力 多协议支持：TCP Client/Server、UDP Client/Server、WebSocket 实时日志面板：虚拟滚动 + 关键词过滤 灵活发送链路：ASCII/HEX、转义解析、校验、定时发送 发送中心抽屉：历史、快捷指令、快速 RUN/PA...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T08:11:07+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://my.oschina.net/u/5783135/blog/19208948",
+      "title": "得物社区搜推公式融合调参框架 - 加乘树 3.0 实战",
+      "url": "https://my.oschina.net/u/5783135/blog/19208948",
+      "summary": "为了明文化直白展示公式全景、方便决策调参方向，直接配公式、线上自动算（既支持精排预估目标融合、也支持业务条件 boost）。我们设计并落地了加乘树调参框架。从 1.0 优化至 3.0，我们提供了：一个调参框架（Java 版、同时引擎基建同学落地了 C++ 版）能支持不同算法环节 “公式即配即用”，一个打通 AB 实验的一站式产...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T07:59:09+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407884/kamailio-v6-1-1-released",
+      "title": "Kamailio v6.1.1 发布，可扩展的开源 SIP 服务器",
+      "url": "https://www.oschina.net/news/407884/kamailio-v6-1-1-released",
+      "summary": "Kamailio SIP Server v6.1.1 稳定版现已发布。Kamailio 是一款开源 SIP 服务器，每秒可处理数千个呼叫建立。Kamailio 可用于构建大型 VoIP 和实时通信平台，例如 presence、WebRTC、即时通讯和其他应用。此外，它还可以轻松扩展 SIP-to-PSTN 网关、PBX 系统或媒体服务器（例如 Asterisk、FreeSWITCH 或 SEMS）。 这是一个...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T07:48:27+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407874",
+      "title": "谷歌 DeepMind 高管公开邀请千问团队入职",
+      "url": "https://www.oschina.net/news/407874",
+      "summary": "谷歌 DeepMind 开发体验负责人 Omar Sanseviero 在社交平台公开发文，向千问团队抛出橄榄枝。 Qwen的朋友们： 若你们中有人渴望建立新家园，打造卓越模型并为开源模型生态系统贡献力量，请随时联系我们！我们的路线图中蕴藏着诸多激动人心的计划，前方还有无数待建的宏伟蓝图。 此前，阿里千问大模型技术负责人林俊旸在社...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T07:37:13+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407865",
+      "title": "开源代码编辑器 Zed 更新服务条款：承诺不训练用户代码、年满 18 岁才能使用 AI 服务",
+      "url": "https://www.oschina.net/news/407865",
+      "summary": "开源代码编辑器 Zed 近日更新了其服务条款（Terms of Service）和隐私政策。这是 Zed 自推出 AI 功能以来一次重要的法律文件调整，官方表示，更新主要是为了让条款与产品现状保持一致，并进一步明确用户数据与 AI 使用的边界。 新条款已于 2026 年 3 月 2 日正式生效。 Zed 团队表示，自上一次条款更新以来，产品发生了多...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T07:15:39+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407850",
+      "title": "用户发现 Chrome 静默安装 Gemini Nano 模型：约 4GB 大小、删除后会再次下载",
+      "url": "https://www.oschina.net/news/407850",
+      "summary": "近日，一则来自 X 平台用户 Zephyrianna 的帖子在开发者和技术社区引发广泛讨论。该用户在排查电脑存储空间异常时，发现自己的 Windows 电脑中出现了一个约 4GB 的 weights.bin 文件，最终追踪到其来源为 Google Chrome 浏览器自动下载的本地 AI 模型。 根据该用户的描述，当其发现 C 盘空间持续减少后，开始逐层排查目录...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T06:33:05+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407847/hikyuu-2-7-7-released",
+      "title": "Hikyuu 2.7.7 发布，超高速开源量化交易框架",
+      "url": "https://www.oschina.net/news/407847/hikyuu-2-7-7-released",
+      "summary": "Hikyuu Quant Framework 基于 C++/Python 的极速量化交易框架，同时可基于策略部件进行资产重用，快速累积策略资产。 2.7.7 版本主要更新 :rocket: 新增特性 feat(factor): 提供了完善的因子管理体系，包括单个因子 Factor 和因子集合 FactorSet 的管理。因子是量化分析的基础构建块，通常由技术指标或其他计算公式构成。...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T06:24:48+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407833",
+      "title": "🔥 AI 员工支持通过多个关键词检索内置文档：开源无代码 / 低代码平台 NocoBase",
+      "url": "https://www.oschina.net/news/407833",
+      "summary": "原文链接：https://www.nocobase.com/cn/blog/weekly-updates-20260305 汇总一周产品更新日志，最新发布可以前往我们的博客查看。 NocoBase 目前更新包括的版本更新包括三个分支：main ，next和 develop。 version.png main ：截止目前最稳定的版本，推荐安装此版本。 next：包含即将发布的新功能，经过初步测试的版本，...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T05:48:42+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://my.oschina.net/dailidong/blog/19208974",
+      "title": "Apache DolphinScheduler 2 月社区动态",
+      "url": "https://my.oschina.net/dailidong/blog/19208974",
+      "summary": "2026 年 2 月，Apache DolphinScheduler 社区保持了活跃的开发节奏。本月的工作重心围绕着系统稳定性的提升、现有功能的改进以及代码质量的优化。社区成员们在修复 Bug、增强用户体验、完善文档以及推进重要架构决策等方面都做出了积极的贡献。",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T05:42:01+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407797",
+      "title": "微软开源 Phi-4-reasoning-vision-15B",
+      "url": "https://www.oschina.net/news/407797",
+      "summary": "微软宣布推出 Phi-4-reasoning-vision-15B，一个拥有 150 亿个参数的开放权重多模态推理模型。 Phi-4-reasoning-vision-15B 是一款功能强大的模型，可用于各种视觉语言任务，例如图像描述、图像问答、文档和收据阅读、作业辅导、图像序列变化推断等等。除了这些通用功能外，它在数学和科学推理以及理解和处理计算机和移动...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T03:40:50+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407795/maku-boot-4-13-released",
+      "title": "🔥MakuBoot 4.13 发布，低代码开发平台，快速开发利器",
+      "url": "https://www.oschina.net/news/407795/maku-boot-4-13-released",
+      "summary": "介绍 maku-boot 是采用 SpringBoot3.5、SpringSecurity6.5、Mybatis-Plus、Vue3、Element-plus 等技术开发的低代码开发平台，旨在为开发者提供一个简洁、高效、可扩展的低代码开发平台。 使用门槛极低，支持国密加密、达梦数据库等，符合信创需求的低代码开发平台。 采用组件模式，扩展不同的业务功能，可以很方便的实现...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T03:35:45+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407794/electron-40-7-0-released",
+      "title": "Electron 40.7.0 发布",
+      "url": "https://www.oschina.net/news/407794/electron-40-7-0-released",
+      "summary": "Electron 是一个使用 JavaScript、HTML 和 CSS 构建跨平台的桌面应用程序。它基于 Node.js 和 Chromium，被 Atom 编辑器和许多其他应用程序使用。Electron 兼容 Mac、Windows 和 Linux，可以构建出三个平台的应用程序。 Electron v40.7.0 现已发布，一些更新内容如下： 特性 新增对--experimental-transform-types的支持...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T03:28:41+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407793",
+      "title": "阿里内部信批准林俊旸辞职，周靖人接管通义实验室",
+      "url": "https://www.oschina.net/news/407793",
+      "summary": "3月5日消息，阿里巴巴CEO吴泳铭发布内部邮件回应林俊旸离职，表示已批准林俊旸的辞职，感谢林俊旸在职期间的辛苦付出。通义实验室的后续工作将由周靖人带领继续推进，同时成立基础模型支持小组，持续加大人工智能领域的研发投入。 传闻，林俊旸此次离开并非此前外界猜测的“开源路线之争”。更大的可能是随着通义体系进入...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T03:27:56+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407785",
+      "title": "字节 AI 视频生成模型 Seedance 2.0 公布定价",
+      "url": "https://www.oschina.net/news/407785",
+      "summary": "字节火山引擎正式公布了 Doubao-Seedance-2.0 视频生成模型的定价标准： 包含视频输入 28 元/百万 tokens； 不包含视频输入 46 元/百万 tokens。 Seedance 2.0 是字节豆包大模型团队推出的新一代多模态创作视频模型，支持图像、视频、音频等多种模态作为参考输入生成视频。据悉，使用 Seedance 2.0 生成 15 秒视频，大约...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T03:13:15+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407780",
+      "title": "林俊旸提出离职后，阿里高管紧急答疑",
+      "url": "https://www.oschina.net/news/407780",
+      "summary": "昨日凌晨，阿里千问大模型技术负责人林俊旸在社交平台上突然宣布离职。随后互联网掀起一阵讨论热浪。据悉，林俊旸是阿里 AI 开源模型的核心推手，也是阿里最年轻的 P10 之一。 而据「智能涌现」独家报道，昨日下午，通义实验室紧急召开了 All Hands 会议，阿里集团 CEO 吴泳铭向千问员工坦诚表示「我应该要更早知道这些」...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T02:45:24+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://my.oschina.net/u/3874284/blog/19206479",
+      "title": "阿里云为何要将数据采集开发套件开源",
+      "url": "https://my.oschina.net/u/3874284/blog/19206479",
+      "summary": "随着 Agent 的不断演进和供应链的持续繁荣，数据采集正从传统的运维工具进化成为决定 Agent 品质的核心基础设施。为什么这么说呢？以下我们从 Agent 的服务可用性、Agent 的输出可靠性，以及 Agent 成本三个维度来分析。",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T02:41:56+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407773/shopxo-6-8-released",
+      "title": "ShopXO 免费开源商城系统 v6.8 版本已发布",
+      "url": "https://www.oschina.net/news/407773/shopxo-6-8-released",
+      "summary": "更新日志 1.【新增】投诉举报插件 2.【新增】订单商品反馈插件 3.【新增】巡查插件 4.【新增】日志插件，支持（审核，更新，删除，操作）等日志记录 5.【新增】AI智能客服，支持（文档、问答、博文）知识库 6.【新增】开屏广告插件 7.【新增】商品新增使用指南，订单使用指导名称和描述自定义 8.【新增】订单溯源增加信息...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T02:29:03+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407771",
+      "title": "Unity 终止中国区访问海外资源商店",
+      "url": "https://www.oschina.net/news/407771",
+      "summary": "全球知名游戏引擎Unity正式发布通知，称因区域许可、分发及合规政策更新，将终止向中国地区（含中国香港、中国澳门特别行政区）的组织提供海外Unity资源商店访问权限，该调整将于2026年3月31日正式生效。 大量开发者也收到了Unity的相关邮件通知。根据邮件提示，相关地区用户后续将无法通过海外商店访问或获取资源；若希...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T02:25:07+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407770/vs-code-1-110-released",
+      "title": "Visual Studio Code 1.110 发布",
+      "url": "https://www.oschina.net/news/407770/vs-code-1-110-released",
+      "summary": "Visual Studio Code 1.110 现已发布，此版本使 agent 更适用于长时间运行和更复杂的任务，为用户提供更强的控制力和更高的可见性，以及扩展 agent 的新方法和更智能的会话管理。 具体更新内容包括： Agent 插件：从“扩展”视图安装预打包的 skills、tools 和 hooks组合包 Agentic browser tools：让 agent 驱动浏览器与...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T02:21:57+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.oschina.net/news/407765",
+      "title": "OpenAI 发布 Windows 版 Codex",
+      "url": "https://www.oschina.net/news/407765",
+      "summary": "OpenAI 宣布正式推出适用于 Windows 系统的 Codex 应用程序。用户可在 Windows 上体验完整的 Codex 应用功能，包括原生 agent sandbox 和对 PowerShell 中 Windows 开发环境的支持。 根据介绍，Windows 版本包含以下功能： 实现智能体多任务处理 —— 按项目和线程分类，并行运行多个编码智能体 保持工作隔离 —— 内置工...",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T01:58:24+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/video/21qReTQmsHdckEC9ZuPZ?utm_source=rss&utm_medium=article",
+      "title": "OpenClaw 热潮下，团队级 AI Coding 怎么落地？",
+      "url": "https://www.infoq.cn/video/21qReTQmsHdckEC9ZuPZ?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/video/21qReTQmsHdckEC9ZuPZ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T18:09:30+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/Gki16Stu5jqbooE6pgvs?utm_source=rss&utm_medium=article",
+      "title": "Gemini 账户 48 小时被盗刷 57 万，三人创业团队站在破产边缘",
+      "url": "https://www.infoq.cn/article/Gki16Stu5jqbooE6pgvs?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Gki16Stu5jqbooE6pgvs?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T18:00:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/Lqh9XKP0zo6RqlMMkLhu?utm_source=rss&utm_medium=article",
+      "title": "万亿级多模态大模型Yuan3.0 Ultra正式开源，加速企业级Agent落地",
+      "url": "https://www.infoq.cn/article/Lqh9XKP0zo6RqlMMkLhu?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Lqh9XKP0zo6RqlMMkLhu?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T17:11:04+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/GTCTH14eAiKrxaAoA7uc?utm_source=rss&utm_medium=article",
+      "title": ".NET 11 ASP.NET Core预览版1带来全新的Blazor组件、改进的导航功能以及WebAssembly支持",
+      "url": "https://www.infoq.cn/article/GTCTH14eAiKrxaAoA7uc?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/GTCTH14eAiKrxaAoA7uc?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T17:00:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/YVquqorayNjdCRW72xxF?utm_source=rss&utm_medium=article",
+      "title": "极客邦启动2026「AI 青禾计划」：QCon & AICon首次向全国高校免费开放",
+      "url": "https://www.infoq.cn/article/YVquqorayNjdCRW72xxF?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/YVquqorayNjdCRW72xxF?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T16:12:39+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/bZG6mCd01ibW34TJZcww?utm_source=rss&utm_medium=article",
+      "title": "借鉴Kotlin/Android技术架构，构建可扩展的SwiftUI iOS应用",
+      "url": "https://www.infoq.cn/article/bZG6mCd01ibW34TJZcww?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/bZG6mCd01ibW34TJZcww?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T16:00:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/7JREpdQWb6a7rMl3SLTd?utm_source=rss&utm_medium=article",
+      "title": "微软发布 Agent Framework 候选版本，简化 .NET 与 Python 智能体开发",
+      "url": "https://www.infoq.cn/article/7JREpdQWb6a7rMl3SLTd?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/7JREpdQWb6a7rMl3SLTd?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T15:00:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/KKE2jJwbx7xQXpuAl4LK?utm_source=rss&utm_medium=article",
+      "title": "在壮大软件领导团队过程中总结的经验教训",
+      "url": "https://www.infoq.cn/article/KKE2jJwbx7xQXpuAl4LK?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/KKE2jJwbx7xQXpuAl4LK?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T14:00:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/gryFJTax0f58Ghw4GisF?utm_source=rss&utm_medium=article",
+      "title": "Sora 浪潮下的视频内容安全：深度伪造检测与水印对抗技术解析",
+      "url": "https://www.infoq.cn/article/gryFJTax0f58Ghw4GisF?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/gryFJTax0f58Ghw4GisF?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T11:29:23+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/qlqdGvfWkwSrKGFSJQFT?utm_source=rss&utm_medium=article",
+      "title": "阿里千问负责人林俊旸离职，高层回应“无关政治斗争”，AI圈刷屏：Qwen 开源时代要变了吗？",
+      "url": "https://www.infoq.cn/article/qlqdGvfWkwSrKGFSJQFT?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/qlqdGvfWkwSrKGFSJQFT?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T10:21:23+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/CzURzjfJdD27dP0TcfLj?utm_source=rss&utm_medium=article",
+      "title": "Elastic MCP 及 Agentic AI：构建可信、上下文感知能力的搜索｜QCon北京",
+      "url": "https://www.infoq.cn/article/CzURzjfJdD27dP0TcfLj?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/CzURzjfJdD27dP0TcfLj?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-05T09:31:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/C05yD2MauyGHZfhBNGQj?utm_source=rss&utm_medium=article",
+      "title": "GPT-5核心推手闪电跳槽，Anthropic CEO高调炫耀员工留存碾压OpenAI，“AI第一公司”光环崩塌？",
+      "url": "https://www.infoq.cn/article/C05yD2MauyGHZfhBNGQj?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/C05yD2MauyGHZfhBNGQj?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T19:05:47+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/ydyggRjpZUGwEZAAdtTF?utm_source=rss&utm_medium=article",
+      "title": "谷歌将其开发者文档带入AI智能体时代",
+      "url": "https://www.infoq.cn/article/ydyggRjpZUGwEZAAdtTF?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ydyggRjpZUGwEZAAdtTF?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T17:00:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/QpgxweT242UrUwxgNu0y?utm_source=rss&utm_medium=article",
+      "title": "美团 AI 浏览器遭开发者公开维权！目前双方已和解，相关代码已完成开源处理",
+      "url": "https://www.infoq.cn/article/QpgxweT242UrUwxgNu0y?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/QpgxweT242UrUwxgNu0y?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T16:55:15+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/1O55AEl0sWVY34y70FpJ?utm_source=rss&utm_medium=article",
+      "title": "Warper：由 Rust 驱动的 React 虚拟化库",
+      "url": "https://www.infoq.cn/article/1O55AEl0sWVY34y70FpJ?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/1O55AEl0sWVY34y70FpJ?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T16:15:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/Z2FAr6DW70sq4tU9q6hv?utm_source=rss&utm_medium=article",
+      "title": "超22万OpenClaw部署实例暴露公网，Agent在大规模“裸奔”",
+      "url": "https://www.infoq.cn/article/Z2FAr6DW70sq4tU9q6hv?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/Z2FAr6DW70sq4tU9q6hv?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T16:14:07+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/GMXyKiUa5vTrYyFyQIx4?utm_source=rss&utm_medium=article",
+      "title": "Quesma 发布 OTelBench，用于评估 OpenTelemetry 基础设施与 AI 性能",
+      "url": "https://www.infoq.cn/article/GMXyKiUa5vTrYyFyQIx4?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/GMXyKiUa5vTrYyFyQIx4?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T16:00:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/9aQU1VWec3hqaW9V0J5r?utm_source=rss&utm_medium=article",
+      "title": "阶跃星辰彻底开源 Step 3.5 Flash：预训练+训练框架全放出，OpenClaw 调用量飙升至 Top 2",
+      "url": "https://www.infoq.cn/article/9aQU1VWec3hqaW9V0J5r?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/9aQU1VWec3hqaW9V0J5r?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T15:20:21+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/TgdAMDxAiG0A4NWMZjyI?utm_source=rss&utm_medium=article",
+      "title": "文化、代码与平台：打造高绩效团队",
+      "url": "https://www.infoq.cn/article/TgdAMDxAiG0A4NWMZjyI?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/TgdAMDxAiG0A4NWMZjyI?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T15:00:00+00:00",
+      "score": 38
+    },
+    {
+      "id": "https://www.infoq.cn/article/ahajHtW6IWVZ2gp7bBHA?utm_source=rss&utm_medium=article",
+      "title": "10小时连崩4次、Claude疯狂宕机！刚把ChatGPT干到295%卸载量，就没顶住二次“爆红”？",
+      "url": "https://www.infoq.cn/article/ahajHtW6IWVZ2gp7bBHA?utm_source=rss&utm_medium=article",
+      "summary": "<div align=\"right\"><a href=\"https://www.infoq.cn/article/ahajHtW6IWVZ2gp7bBHA?utm_source=rss&amp;utm_medium=article\">点击查看原文></a></div>",
+      "source": "InfoQ 中文",
+      "source_id": "infoq",
+      "source_type": "rss",
+      "priority": false,
+      "topics": [
+        "cn-tech"
+      ],
+      "published_at": "2026-03-04T14:52:42+00:00",
+      "score": 38
+    }
+  ],
+  "total": 159,
+  "fetch_results": [
+    {
+      "type": "rss",
+      "count": 159,
+      "status": "ok"
+    }
+  ],
+  "fetched_at": "2026-03-05T22:48:58.740012",
+  "config": {
+    "hours": 24,
+    "sources": [
+      "rss"
+    ],
+    "disable": []
+  }
+}

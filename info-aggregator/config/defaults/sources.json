@@ -1,0 +1,24 @@
+{
+  "_description": "Info-Aggregator 数据源配置",
+  "_version": "1.0.0",
+  "sources": [
+    {"id": "simonwillison", "type": "rss", "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "enabled": true, "priority": true, "topics": ["llm", "ai-agent"]},
+    {"id": "openai-blog", "type": "rss", "name": "OpenAI Blog", "url": "https://openai.com/blog/rss.xml", "enabled": true, "priority": true, "topics": ["llm"]},
+    {"id": "huggingface-blog", "type": "rss", "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "enabled": true, "priority": true, "topics": ["ml"]},
+    {"id": "bestblogs-zh", "type": "rss", "name": "BestBlogs 中文", "url": "https://www.bestblogs.dev/zh/feeds/rss?timeFilter=1d&minScore=80", "enabled": true, "priority": true, "topics": ["cn-tech", "ai"]},
+    {"id": "36kr", "type": "rss", "name": "36氪", "url": "https://36kr.com/feed", "enabled": true, "topics": ["cn-tech"]},
+    {"id": "huxiu", "type": "rss", "name": "虎嗅", "url": "https://www.huxiu.com/rss/0.xml", "enabled": true, "topics": ["cn-tech"]},
+    {"id": "solidot", "type": "rss", "name": "Solidot", "url": "https://www.solidot.org/index.rss", "enabled": true, "topics": ["cn-tech"]},
+    {"id": "oschina", "type": "rss", "name": "开源中国", "url": "https://www.oschina.net/news/rss", "enabled": true, "topics": ["cn-tech"]},
+    {"id": "infoq", "type": "rss", "name": "InfoQ 中文", "url": "https://www.infoq.cn/feed", "enabled": true, "topics": ["cn-tech"]},
+    {"id": "hackernews", "type": "rss", "name": "Hacker News", "url": "https://hnrss.org/frontpage", "enabled": true, "priority": true, "topics": ["tech"]},
+    {"id": "twitter-ai", "type": "twitter", "name": "AI Twitter", "accounts": [], "lists": [], "enabled": true, "topics": ["ai-twitter"]},
+    {"id": "youtube-ai", "type": "youtube", "name": "AI YouTube", "channels": [], "enabled": true, "topics": ["ai-video"]},
+    {"id": "github-releases", "type": "github", "name": "GitHub Releases", "repos": [], "enabled": true, "topics": ["oss"]},
+    {"id": "github-trending", "type": "github-trending", "name": "GitHub Trending", "languages": ["python", "typescript"], "enabled": true, "topics": ["oss"]},
+    {"id": "reddit-ai", "type": "reddit", "name": "Reddit AI", "subreddits": ["MachineLearning", "artificial"], "enabled": true, "topics": ["ai-discuss"]},
+    {"id": "xiaoyuzhou", "type": "podcast", "name": "小宇宙播客", "feeds": [], "enabled": true, "topics": ["ai-podcast"]},
+    {"id": "v2ex", "type": "v2ex", "name": "V2EX", "enabled": true, "topics": ["cn-tech"]},
+    {"id": "huggingface-papers", "type": "huggingface", "name": "HuggingFace Papers", "enabled": true, "topics": ["ml-paper"]}
+  ]
+}
